@@ -1,0 +1,204 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+
+h1{
+    padding-top: 20px;
+    padding-bottom: 20px;
+    color: #0b3977;
+    text-align: center;
+}
+
+.right , .left{
+    width: 50%;
+}
+
+.header{
+    text-align: center;
+    padding: 4px;
+}
+.header h1{
+    color: #0b3977;
+    font-size: 45px;
+
+}
+.left h1{
+    text-align: left;
+}
+
+
+.navbar{
+    background-color: #0a2f64;
+    padding: 20px;
+}
+
+.navbar ul{
+    list-style: none;
+    display: flex;          /* ek line me layega */
+    justify-content: center; /* center me */
+    gap: 30px;               /* links ke beech distance */
+}
+
+.navbar li a{
+    color: white;
+    text-decoration: none;
+    font-size: 24px;
+    padding: 10px 15px;
+    transition: 0.3s;
+}
+
+.navbar li a:hover{
+    background-color: white;
+    color: #0a2f64;
+    border-radius: 5px;
+}
+
+.cont{
+    margin: 5%;
+    display: flex;
+}
+
+.cont h1{
+    color: #0b3977;
+    font-size: 2.5rem;
+}
+.cont h2{
+    margin-top: 25px;
+    margin-bottom: 25px;
+    color: red;
+    font-size: 2rem;
+}
+.cont p{
+    font-size: 1.3rem;
+}
+.cont img{
+    width: 100%;
+}
+
+
+.cont button{
+    margin-top: 20px;
+    padding: 14px;
+    background-color: #0a2f64;
+    border-radius:10px ;
+    color: white;
+    font-size: 1.5rem;
+}
+.cont button:hover{
+    background-color: white;
+    color: #0a2f64;
+    border: 4px solid #0a2f64;
+}
+
+.footer{
+    width: 100%;
+    padding: 25px;
+    background-color: #0a2f64;
+    text-align: center;
+    color: white;
+}
+/*-------------------------------resume-------------------------------------*/
+
+.menu{
+    padding: 5px;
+    display: flex;
+}
+
+.info-1 , .info-2{
+
+    width: 50%;
+}
+
+.box{
+    padding-top: 20px;
+    padding-left: 20%;
+    padding-bottom: 20px;
+}
+.box h3{
+    padding-bottom: 10px;
+    font-size: 2rem;
+    color: #0a2f64;
+}
+.box p , ul{
+    font-size: 1.2rem;
+    padding-left: 35px;
+}
+/*--------------------------------form--------------------------*/
+.for{
+    display: flex;
+    padding-top: 50px;
+    padding-left: 5%;
+    padding-bottom: 115px;
+}
+form{
+    width: 500px;
+    margin: 30px , auto;
+    background: #fff;
+    border-radius: 10px;
+}
+label{
+    font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select, textarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 2px solid black;
+    font-size: 15px;
+}
+
+
+.for button{
+    margin-top: 20px;
+    padding: 14px;
+    background-color: #0a2f64;
+    border-radius:10px ;
+    color: white;
+    font-size: 1.5rem;
+}
+.for button:hover{
+    background-color: white;
+    color: #0a2f64;
+    border: 4px solid #0a2f64;
+}
+
+/*----------------------------------department------------------------*/
+table{
+    width: 80%;
+    margin-top:4%;
+    margin-left: 10%;
+    margin-bottom: 8%;
+    border-collapse: collapse;
+}
+
+
+th , td , th{
+    text-align: left;
+    padding-left: 25px;
+    border: 4px solid black;
+    border-collapse: collapse;  
+}
+
+th{
+    padding: 5px;
+    font-size: 2rem;
+    color: #0a2f64;
+}
+
+td{
+    padding: 10px;
+    font-size: 1.2rem;
+    font-weight: bolder;
+}
